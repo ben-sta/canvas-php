@@ -45,7 +45,15 @@ SVG and DXF output only require Ctype. PDF output uses its own rendering engine 
 
 ## Installation
 
-Canvas PHP is distributed as a single PHP file. No Composer, autoloader or build tools are required. Download [`canvas.php`](canvas.php) and include it in your application :
+Canvas PHP is distributed as a single PHP file. No autoloader or build tools are required.
+
+**With Composer :**
+
+```bash
+composer require ben-sta/canvas-php
+```
+
+**Without Composer :** download [`canvas.php`](canvas.php) and include it in your application :
 
 ```php
 require_once __DIR__ . '/canvas.php';

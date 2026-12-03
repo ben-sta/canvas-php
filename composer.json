@@ -1,0 +1,25 @@
+{
+    "name": "ben-sta/canvas-php",
+    "description": "Object-oriented PHP graphics library for SVG, DXF, PNG, JPEG and PDF",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [ "svg", "pdf", "dxf", "png", "jpeg", "graphics", "drawing", "cad" ],
+    "homepage": "https://ben-sta.github.io/canvas-php/",
+    "authors": [
+        {
+            "name": "Benjamin",
+            "homepage": "https://github.com/ben-sta"
+        }
+    ],
+    "require": {
+        "php": ">=8.3",
+        "ext-ctype": "*"
+    },
+    "suggest": {
+        "ext-gd": "Required for PNG and JPEG output",
+        "ext-zlib": "Required for PDF output"
+    },
+    "autoload": {
+        "files": [ "canvas.php" ]
+    }
+}
